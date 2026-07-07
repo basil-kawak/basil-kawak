@@ -6,6 +6,6 @@ I currently own the CRM and dashboard modules of a multi-tenant SaaS platform us
 
 On the side I built and run a **B2B wholesale ordering platform** (React Native + Next.js + Node.js), live in production and in daily use by a wholesale business and its customers.
 
-**Stack:** React · Next.js · TypeScript · Node.js · Express · MongoDB · PostgreSQL · Redis · Tailwind CSS · Jest · Playwright
+**Stack:** React · Next.js · TypeScript · Node.js · Express · MongoDB · Ruby on Rails · PostgreSQL · Redis · Tailwind CSS · Jest
 
 📫 [basilalisaa@gmail.com](mailto:basilalisaa@gmail.com) · [Portfolio](https://basil-kawak.github.io) · [LinkedIn](https://www.linkedin.com/in/basil-m-al-isa-815252199)
